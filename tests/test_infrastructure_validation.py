@@ -95,7 +95,7 @@ def test_packaging_configuration():
     assert 'webdriver-manager' in requirements_content
     assert 'pytest' in requirements_content
 
-    readme_content = readme_path.read_text()
+    readme_content = readme_path.read_text(encoding='utf-8')
     assert 'pypi/v/whatsapp-osint' in readme_content
 
 

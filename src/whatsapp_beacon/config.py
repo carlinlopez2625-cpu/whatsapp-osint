@@ -26,7 +26,7 @@ class Config:
 
     def _load_from_file(self, filepath: str) -> Dict[str, Any]:
         try:
-            with open(filepath, 'r') as f:
+            with open(filepath, 'r', encoding='utf-8') as f:
                 return yaml.safe_load(f) or {}
         except (OSError, yaml.YAMLError) as e:
             print(f"Warning: Could not load config file: {e}")
